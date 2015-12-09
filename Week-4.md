@@ -1,1 +1,0 @@
-In week 4 we decided to use the API after all and tried using a handlebar to push our data into a list. 
