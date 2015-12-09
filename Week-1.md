@@ -1,0 +1,1 @@
+During Week 1 our group worked out an idea for the CtH project and created the frame for the website. A HTML, CSS and JS were created.
