@@ -17,5 +17,6 @@ Later during the week we tried to make some improvements. We decided to use the 
 - We need that result to be linked to the genrenumber we got out of the API.
 
 **Week 4:**
+
 During week 4 we managed to get a very decisive part working. If one now chooses the option "happy", we get some movies from the API on the webpage. We got this working by accessing the genre_ids over the API (for example: "happy" = comedy, which has the genre_id 35). What we need to do next is get this working for every mood that was created. 
 
