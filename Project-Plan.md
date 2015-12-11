@@ -7,4 +7,4 @@
 - A random movie button
 - Preferred genre & more specific details like certain actor, watching alone or with friends, watching with boyfriend/girlfriend, etc. 
 
-4. Make sure evrything runs smoothly. 
+4. Make sure everything runs smoothly. 
