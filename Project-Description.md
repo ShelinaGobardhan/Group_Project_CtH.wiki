@@ -1,6 +1,6 @@
 **Goal:** 
 
-To create a movie suggestion genrator (The Movie Selector) that would give out movie suggestions based on the input of an individual’s mood.
+To create a movie suggestion generator (The Movie Selector) that would give out movie suggestions based on the input of an individual’s mood.
 
 **Idea behind the goal:** 
 
