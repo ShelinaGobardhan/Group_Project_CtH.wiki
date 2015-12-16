@@ -3,4 +3,6 @@ Lessons learned during the course:
 -  How to apply knowledge of basic programming building blocks.
 
 Difficulties that we encountered during the project: 
-- 
+- Finding an API that is open to public and functioning correctly. 
+- Making the API work after finding it. 
+- Using the handlebars correctly.
